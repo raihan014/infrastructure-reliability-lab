@@ -2,6 +2,11 @@
 
 <!-- [PRESERVE EXISTING BASELINE] Retain all original sections verbatim from repository: Core Rules; Environment constraints; Health endpoint contract; Documentation map. -->
 
+TODO: missing - Core Rules
+TODO: missing - Environment constraints
+TODO: missing - Health endpoint contract
+TODO: missing - Documentation map
+
 ## Agentic Safety Rules `[PROPOSED]`
 
 These rules govern both coding agents editing this repository and the runtime autonomous security agent operating on the Ubuntu Server 24.04 LTS VM.
