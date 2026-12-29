@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "infrastructure-reliability-lab"
+version = "0.1.0"
+description = "Small FastAPI service for the Infrastructure Reliability Lab"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "prometheus-client>=0.21,<1",
+    "uvicorn>=0.34,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.28,<1",
+    "pytest>=8,<9",
+]
+
+[project.scripts]
+lab-init-db = "labapp.db:init_db_cli"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
